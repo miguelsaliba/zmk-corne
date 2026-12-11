@@ -34,6 +34,11 @@
 
 &soft_off { hold-time-ms = <2000>; };
 
+&sk {
+    release-after-ms = <500>;
+    quick-release;
+};
+
 &mmv_input_listener {
     MOUSESLOW {
         layers = <MOUSESLOW>;
